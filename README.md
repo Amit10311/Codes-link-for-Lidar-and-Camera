@@ -106,30 +106,30 @@ Father of LIDAR and IMU integration
 
 1. **Voxel-Based Methods** 
 
-* **VFF**: Voxel Field Fusion for 3D Object Detection
-   * VFF aims to maintain cross-modality consistency by representing and Image fusing augmented image features as a ray in the voxel field.
-   * `Code:` https://github.com/dvlab-research/VFF
-   * ![image](https://user-images.githubusercontent.com/20908007/216046489-825042e2-4e59-4bdc-80f9-572b55d68cd9.png)
-
-* **PIXOR :** Real-time 3D Object Detection from Point Clouds
-   * https://arxiv.org/pdf/1902.06326.pdf
-   * `Code:` https://github.com/philip-huang/PIXOR
-
-*  **PointPillars:** Fast Encoders for Object Detection from Point Clouds
-   * https://arxiv.org/pdf/1812.05784.pdf
-   *  `Code:` https://github.com/nutonomy/second.pytorch
-   *  https://github.com/NVIDIA-AI-IOT/CUDA-PointPillars
+   * **VFF**: Voxel Field Fusion for 3D Object Detection
+      * VFF aims to maintain cross-modality consistency by representing and Image fusing augmented image features as a ray in the voxel field.
+      * `Code:` https://github.com/dvlab-research/VFF
+      * ![image](https://user-images.githubusercontent.com/20908007/216046489-825042e2-4e59-4bdc-80f9-572b55d68cd9.png)
+   
+   * **PIXOR :** Real-time 3D Object Detection from Point Clouds
+      * https://arxiv.org/pdf/1902.06326.pdf
+      * `Code:` https://github.com/philip-huang/PIXOR
+   
+   *  **PointPillars:** Fast Encoders for Object Detection from Point Clouds
+      * https://arxiv.org/pdf/1812.05784.pdf
+      *  `Code:` https://github.com/nutonomy/second.pytorch
+      *  https://github.com/NVIDIA-AI-IOT/CUDA-PointPillars
    
 2. **Point-based Methods:** Suitable for indoor scenes (high object density), not for outdoor scenes (large-scale point clouds) 
 
-* **PointNet++:** Deep Hierarchical Feature Learning on Point Sets in a Metric Space - 2017 
-   * https://arxiv.org/pdf/1706.02413.pdf
-   * `Code:` https://github.com/charlesq34/pointnet2 
-   
-* **PointRCNN:** 3D Object Proposal Generation and Detection from raw Point Cloud  
-   *  https://arxiv.org/pdf/1812.04244.pdf 
-   *  The whole framework is composed of two stages: stage-1 for the bottom-up 3D proposal generation and stage-2 for refining proposals in the canonical coordinates to obtain the final detection results. 
-   * `Code:` https://github.com/sshaoshuai/PointRCNN 
+   * **PointNet++:** Deep Hierarchical Feature Learning on Point Sets in a Metric Space - 2017 
+      * https://arxiv.org/pdf/1706.02413.pdf
+      * `Code:` https://github.com/charlesq34/pointnet2 
+      
+   * **PointRCNN:** 3D Object Proposal Generation and Detection from raw Point Cloud  
+      *  https://arxiv.org/pdf/1812.04244.pdf 
+      *  The whole framework is composed of two stages: stage-1 for the bottom-up 3D proposal generation and stage-2 for refining proposals in the canonical coordinates to obtain the final detection results. 
+      * `Code:` https://github.com/sshaoshuai/PointRCNN 
    
 3. 3D Machine Learning 201 Guide: Point Cloud Semantic Segmentation
    * https://lnkd.in/dv88uk39 
@@ -166,9 +166,8 @@ Father of LIDAR and IMU integration
 1. Ros_Summit_XL_basics
    * `Code:` https://github.com/Amit10311/Ros_Summit_XL_basics 
 
- 2. Summit XL Navigation
+2. Summit XL Navigation
    * `Code:` https://github.com/Mostafa-wael/Summit-XL-Navigation
-
 
 #### Simulators 
 1. TensorFlow Implementation for Computing a Semantically Segmented Bird's Eye View (BEV) Image Given the Images of Multiple Vehicle-Mounted Cameras.
