@@ -1,12 +1,12 @@
 # Codes and Research paper links for Lidar and Camera
-Codes links for implementation on LiDAR and Camera
+Code links for implementation on LiDAR and Camera
 
 * https://modelnet.cs.princeton.edu/
 
 
 ## LiDAR
 
-1. Codes for "Learning Lightweight Lane Detection CNNs by Self Attention Distillation" 
+1. Code for "Learning Lightweight Lane Detection CNNs by Self Attention Distillation" 
     * https://github.com/cardwing/Codes-for-Lane-Detection
     
 2. Spatial CNN for Traffic Lane Detection 
@@ -16,11 +16,11 @@ Codes links for implementation on LiDAR and Camera
    
 3. See Eye to Eye: A Lidar-Agnostic 3D Detection Framework for Unsupervised Multi-Target Domain Adaptation
    * https://arxiv.org/pdf/2111.09450.pdf
-   * `Code :` https://github.com/darrenjkt/SEE-MTDA
+   * `Code:` https://github.com/darrenjkt/SEE-MTDA
    * ![image](https://user-images.githubusercontent.com/20908007/216046992-5da20827-1792-40d0-9f0a-37b965a866f0.png)
 
    
-4. Simultaneous Location of Rail Vehicles and Mapping of Environment with Multiple LiDARs
+4. Simultaneous Localization of Rail Vehicles and Mapping of Environment with Multiple LiDARs
    * https://arxiv.org/pdf/2112.13224.pdf 
 
 5. Point-to-Voxel Knowledge Distillation for LiDAR Semantic Segmentation (CVPR 2022)
@@ -60,13 +60,13 @@ Father of LIDAR and IMU integration
    * `Code:` https://github.com/Amit10311/zed-examples
 
 2. Mask R-CNN for Object Detection and Segmentation
-   * Clone reposotory git clone https://github.com/matterport/Mask_RCNN.git
-   * `Code :` https://github.com/NNtamp/Personal-Repository
+   * Clone repository git clone https://github.com/matterport/Mask_RCNN.git
+   * `Code:` https://github.com/NNtamp/Personal-Repository
    * ![image](https://user-images.githubusercontent.com/20908007/216045770-89ce560d-4483-4991-a0d0-905a89d0039f.png)  
    
 3. Segment Anything
    * https://ai.facebook.com/research/publications/segment-anything/
-   * `Code :` https://github.com/facebookresearch/segment-anything
+   * `Code:` https://github.com/facebookresearch/segment-anything
    * ![image](https://user-images.githubusercontent.com/20908007/230338414-05d7a66b-b6d9-4843-8807-58786b328004.png)
 
    
@@ -100,23 +100,23 @@ Father of LIDAR and IMU integration
    
 * **PIXOR :** Real-time 3D Object Detection from Point Clouds
    * https://arxiv.org/pdf/1902.06326.pdf
-   * `Code :` https://github.com/philip-huang/PIXOR
+   * `Code:` https://github.com/philip-huang/PIXOR
 
-*  **PointPillars :** Fast Encoders for Object Detection from Point Clouds
+*  **PointPillars:** Fast Encoders for Object Detection from Point Clouds
    * https://arxiv.org/pdf/1812.05784.pdf
-   *  `Code :` https://github.com/nutonomy/second.pytorch
+   *  `Code:` https://github.com/nutonomy/second.pytorch
    *  https://github.com/NVIDIA-AI-IOT/CUDA-PointPillars
    
-2. **Point-base Methods :** Suitable for in-door scenes (high object density) not for out-door ( large scale point clouds) 
+2. ** Point-based Methods:** Suitable for indoor scenes (high object density), not for outdoor scenes (large-scale point clouds) 
 
-* **PointNet++ :** Deep Hierarchical Feature Learning on Point Sets in a Metric Space - 2017 
+* **PointNet++:** Deep Hierarchical Feature Learning on Point Sets in a Metric Space - 2017 
    * https://arxiv.org/pdf/1706.02413.pdf
-   * `Code :` https://github.com/charlesq34/pointnet2 
+   * `Code:` https://github.com/charlesq34/pointnet2 
    
-* **PointRCNN :** 3D Object Proposal Generation and Detection from raw Point Cloud  
+* **PointRCNN:** 3D Object Proposal Generation and Detection from raw Point Cloud  
    *  https://arxiv.org/pdf/1812.04244.pdf 
    *  The whole framework is composed of two stages: stage-1 for the bottom-up 3D proposal generation and stage-2 for refining proposals in the canonical coordinates to obtain the final detection results. 
-   * `Code :` https://github.com/sshaoshuai/PointRCNN 
+   * `Code:` https://github.com/sshaoshuai/PointRCNN 
    
 3. 3D Machine Learning 201 Guide: Point Cloud Semantic Segmentation
    * https://lnkd.in/dv88uk39 
@@ -128,7 +128,7 @@ Father of LIDAR and IMU integration
    * `Code:` https://github.com/qianguih/voxelnet
  
 6. **OpenPCDet**
-   * OpenPCDet is a clear, simple, self-contained open source project for LiDAR-based 3D object detection.
+   * OpenPCDet is a clear, simple, self-contained open-source project for LiDAR-based 3D object detection.
    * `Code:` https://github.com/open-mmlab/OpenPCDet
 
  
