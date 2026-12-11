@@ -25,3 +25,36 @@
 
 5. **ROS 2 Lessons and Build Instructions**
    * https://www.hadabot.com/build-learn.html
+
+6. **The Math: Mathematics for Machine Learning**
+    * https://mml-book.github.io
+    * https://mml-book.github.io/book/mml-book.pdf
+    * https://github.com/mml-book/mml-book.github.io/tree/master/tutorials
+
+7. **Probability: Probabilistic Machine Learning: An Introduction**
+    * https://lnkd.in/gYiuFyCv
+
+8. **Deep learning, by Goodfellow, Bengio & Courville**
+    * https://lnkd.in/gvySmTn7
+    * https://www.deeplearningbook.org/
+
+9. **Computer vision, from MIT**
+    * https://visionbook.mit.edu
+
+10. **State estimation (how a robot knows where it is)**
+    * https://lnkd.in/gm8cpzYq
+
+11. **Motion planning**
+    * https://lnkd.in/g_HiE3XE
+
+12. **Control**
+    * https://fbswiki.org
+
+13. **Reinforcement learning, by Sutton & Barto**
+    * https://lnkd.in/gjEPpaPZ
+
+14. **Decision making**
+    * https://algorithmsbook.com
+
+15. **Robot learning, by the Hugging Face LeRobot team**
+  * https://lnkd.in/g-YDtGj9
