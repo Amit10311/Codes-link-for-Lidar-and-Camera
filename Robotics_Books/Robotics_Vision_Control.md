@@ -57,4 +57,4 @@
     * https://algorithmsbook.com
 
 15. **Robot learning, by the Hugging Face LeRobot team**
-  * https://lnkd.in/g-YDtGj9
+    * https://lnkd.in/g-YDtGj9
