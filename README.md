@@ -1,10 +1,29 @@
-# Codes and Research paper links for Lidar and Camera
-Code links for implementation on LiDAR and Camera
+## LiDAR, Camera & Robotics Resources
 
-* https://modelnet.cs.princeton.edu/
+A curated collection of research papers, open-source implementations, datasets, tutorials, and tools for LiDAR, computer vision, sensor fusion, and robotics.
+
+**Code and Research paper links for Lidar and Camera**
+ * Code links for implementation on LiDAR and Camera
+ * https://modelnet.cs.princeton.edu/
 
 
-## LiDAR
+## Table of Contents
+
+1. [LiDAR](#1-lidar)
+2. [LiDAR-Inertial Odometry](#2-lidar-inertial-odometry)
+3. [Camera](#3-camera)
+4. [Fusion Models (LiDAR + Cameras)](#4-fusion-model-lidar--cameras)
+5. [Point Cloud](#5-point-cloud)
+6. [Deep Learning](#6-deep-learning)
+7. [Robots](#7-robots)
+8. [Simulators](#simulators)
+9. [Working with Drones](#8-working-with-drones)
+10. [Programming](#9-programming)
+11. [Courses](#10-courses)
+12. [GitHub](#11-github)
+13. [Code Resources](#12-code)
+
+#### 1. LiDAR
 
 1. Code for "Learning Lightweight Lane Detection CNNs by Self Attention Distillation" 
     * https://github.com/cardwing/Codes-for-Lane-Detection
@@ -30,19 +49,17 @@ Code links for implementation on LiDAR and Camera
    * https://github.com/DerrickXuNu/v2x-vit
 
 
-## LiDAR-Inertial Odometry
+#### 2. LiDAR-Inertial Odometry
 Father of LIDAR and IMU integration  
   * https://www.researchgate.net/profile/Fu-Zhang-14
 
 1. **LIO-Livox** (A Robust LiDAR-Inertial Odometry for Livox LiDAR)
    * `Code:` https://github.com/Livox-SDK/LIO-Livox
 
-
 2. **LIO-mapping:** A Tightly Coupled 3D Lidar and Inertial Odometry and Mapping Approach --  ICRA 2019
-   * `Code:` https://github.com/hyye/lio-mapping
+   * `Code:` https://github.com/hyye/lio-mapping     
      
-     
-3. LOAM_NOTED
+3. **LOAM_NOTED**
    * `Code:` https://github.com/cuitaixiang/LOAM_NOTED
 
 4. **FAST-LIO** Robust Real-time LiDAR-inertial Initialization 
@@ -55,7 +72,7 @@ Father of LIDAR and IMU integration
    * `Code :` https://github.com/hku-mars/FAST_LIO  (2021-07-05 Update) 
 
 
-## Camera
+#### 3. Camera
 1. zed-examples
    * `Code:` https://github.com/Amit10311/zed-examples
 
@@ -67,12 +84,10 @@ Father of LIDAR and IMU integration
 3. Segment Anything
    * https://ai.facebook.com/research/publications/segment-anything/
    * `Code:` https://github.com/facebookresearch/segment-anything
-   * ![image](https://user-images.githubusercontent.com/20908007/230338414-05d7a66b-b6d9-4843-8807-58786b328004.png)
+   * ![image](https://user-images.githubusercontent.com/20908007/230338414-05d7a66b-b6d9-4843-8807-58786b328004.png)   
 
    
-   
-## Fusion model (LiDAR + Cameras)
-
+#### 4. Fusion model (LiDAR + Cameras)
 1. A Deep Learning Approach for LiDAR Resolution-Agnostic Object Detection 
    * https://hal.archives-ouvertes.fr/hal-03485613/document  (2021)
    * ![image](https://user-images.githubusercontent.com/20908007/204545251-ece1f16f-ff77-417d-818c-ddfbb045c227.png)
@@ -87,8 +102,7 @@ Father of LIDAR and IMU integration
    * ![image](https://user-images.githubusercontent.com/20908007/216044964-9bdbbda1-a1be-4d9a-ab1c-5feb59efb61c.png)
 
 
-
-## Point Cloud
+#### 5. Point Cloud
 
 1. **Voxel-Based Methods** 
 
@@ -97,7 +111,6 @@ Father of LIDAR and IMU integration
    * `Code:` https://github.com/dvlab-research/VFF
    * ![image](https://user-images.githubusercontent.com/20908007/216046489-825042e2-4e59-4bdc-80f9-572b55d68cd9.png)
 
-   
 * **PIXOR :** Real-time 3D Object Detection from Point Clouds
    * https://arxiv.org/pdf/1902.06326.pdf
    * `Code:` https://github.com/philip-huang/PIXOR
@@ -107,7 +120,7 @@ Father of LIDAR and IMU integration
    *  `Code:` https://github.com/nutonomy/second.pytorch
    *  https://github.com/NVIDIA-AI-IOT/CUDA-PointPillars
    
-2. ** Point-based Methods:** Suitable for indoor scenes (high object density), not for outdoor scenes (large-scale point clouds) 
+2. **Point-based Methods:** Suitable for indoor scenes (high object density), not for outdoor scenes (large-scale point clouds) 
 
 * **PointNet++:** Deep Hierarchical Feature Learning on Point Sets in a Metric Space - 2017 
    * https://arxiv.org/pdf/1706.02413.pdf
@@ -132,7 +145,7 @@ Father of LIDAR and IMU integration
    * `Code:` https://github.com/open-mmlab/OpenPCDet
 
  
-## DEEP-LEARNING
+#### 6. DEEP-LEARNING
 1. FUNDAMENTALS OF DEEP LEARNING
    * https://github.com/Amit10311/FUNDAMENTALS-OF-DEEP-LEARNING
 
@@ -149,17 +162,15 @@ Father of LIDAR and IMU integration
    * https://github.com/sgrvinod/a-PyTorch-Tutorial-to-Object-Detection
 
 
-
-## Robots 
+#### 7. Robots 
 1. Ros_Summit_XL_basics
-   * `Code:` https://github.com/Amit10311/Ros_Summit_XL_basics
-   
+   * `Code:` https://github.com/Amit10311/Ros_Summit_XL_basics 
 
  2. Summit XL Navigation
    * `Code:` https://github.com/Mostafa-wael/Summit-XL-Navigation
-    
-  
-## Simulators 
+
+
+#### Simulators 
 1. TensorFlow Implementation for Computing a Semantically Segmented Bird's Eye View (BEV) Image Given the Images of Multiple Vehicle-Mounted Cameras.
    * https://github.com/ika-rwth-aachen/Cam2BEV
 
@@ -173,7 +184,7 @@ Father of LIDAR and IMU integration
    * https://github.com/Fields2Cover/Fields2Cover 
 
   
-## Working with Drone 
+#### 8. Working with Drones 
 1. Intelligent Quads Tutorials
    * https://github.com/Intelligent-Quads/iq_tutorials
 
@@ -182,14 +193,13 @@ Father of LIDAR and IMU integration
    * https://github.com/ethz-asl/mav_trajectory_generation
 
 
-
-## Programming 
+#### 9. Programming 
 
 1. Classic Programming Books
    * https://github.com/jobbole/awesome-programming-books 
 
 
-## Courses 
+#### 10. Courses 
 1. Sensor Fusion Udacity 
    * https://github.com/YoungGer/Udacity-SensorFusion-NanoDegree
    * https://github.com/fanweng/Udacity-Sensor-Fusion-Nanodegree/projects
@@ -200,10 +210,10 @@ Father of LIDAR and IMU integration
    * https://github.com/ChenBohan/Robotics-Sensor-Fusion-03-UKF-Unscented-Kalman-Filter
    * https://github.com/ChenBohan/Robotics-Path-Planning-05-CarND-Path-Planning-Project 
    
-## GITHUB 
+#### 11. GITHUB 
 1. Git CI Actions
    * https://github.com/actions/cache
 
-## Code 
-* Code Search : https://archive.softwareheritage.org/
-* Papers with code : https://paperswithcode.com/
+#### 12. Code 
+* Code Search: https://archive.softwareheritage.org/
+* Papers with code: https://paperswithcode.com/
