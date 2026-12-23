@@ -48,8 +48,8 @@
    - Deep perception and pose estimation
    - Reinforcement learning
    - Soft robotics and tactile sensing
-  
 ---
+
 ### **2. ROS 2 & Robot Programming**
 
 1. **ROS 2_ patterns, anti-patterns, frameworks and best practices by Marco Matteo Bassa (2023)**
@@ -64,44 +64,42 @@
    * Approaches ROS2 from three different but complementary dimensions: the Community, Computation Graph, and the Workspace
    * Includes a complete simulated robot, development and testing strategies, Behavior Trees, and Nav2 description, setup, and use.
 
-4. **ROS 2 Lessons and Build Instructions**
-   - https://www.hadabot.com/build-learn.html
+4. **ROS 2 Lessons and Build Instructions**  - https://www.hadabot.com/build-learn.html
    
-5. **Articulated Robotics Tutorials**
-   - https://articulatedrobotics.xyz
-
+5. **Articulated Robotics Tutorials** - https://articulatedrobotics.xyz
 ---
+
 ### **3. Probability & State Estimation**
 
 1. **Probabilistic Machine Learning: An Introduction** - https://lavalle.pl/planning/
 2. **State Estimation** - https://lnkd.in/gm8cpzYq
-
 ---
+
 ### **4. Computer Vision & Deep Learning**
 
 1. **Deep Learning — Goodfellow, Bengio & Courville** - https://www.deeplearningbook.org/
 2. **Computer Vision — MIT** - https://visionbook.
-
 ---
+
 ### **5. Motion Planning & Control**
 
 1. **Motion Planning** - https://lnkd.in/g_HiE3XE
 2. **Control** - https://fbswiki.org
 3. **Underactuated Robotics — MIT** - https://underactuated.
 4. **A Tutorial on Manipulator Differential Kinematics** - https://github.com/jhavl/dkt
+--- 
 
----   
 ### **6. Reinforcement Learning & Robot Learning**
 
 1. **Reinforcement Learning — Sutton & Barto** - https://lnkd.in/gjEPpaPZ
 2. **Robot Learning — Hugging Face LeRobot** - https://lnkd.in/g-YDtGj9
-
 ---
+
 ### **7. Decision Making**
 
 1. **Algorithms for Decision Making** - https://algorithmsbook.com
-
 ---
+
 ### **8. Robotics Tools & Libraries**
 
 1. **Robotics Toolbox for Python (Peter Corke)** - https://github.com/petercorke/robotics-toolbox-python
